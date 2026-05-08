@@ -1,0 +1,20 @@
+{
+  "name": "devtinder",
+  "version": "1.0.0",
+  "description": "Tinder",
+  "main": "index.js",
+  "scripts": {
+    "start": "node src/App.js",
+    "dev": "nodemon src/App.js"
+  },
+  "keywords": [
+    "Javascript",
+    "node",
+    "jS"
+  ],
+  "author": "Sumit",
+  "license": "ISC",
+  "dependencies": {
+    "express": "^5.2.1"
+  }
+}
