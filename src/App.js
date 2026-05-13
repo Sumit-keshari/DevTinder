@@ -1,15 +1,23 @@
 const express = require('express');
 const app = express();
 
-app.use("/", (req, res) => {
-  res.send("Hello World 1 and my name is sumit k")
+
+app.get("/user", (req, res) => {
+  res.send({firstname: "sumit", lastname: "kumar"})
 });
-app.use("/hello", (req, res) => {
-  res.send("Hello World 2")
+
+app.post("/user", (req, res) => {
+  res.send({firstname: "Sumit", lastname: "Kumar"})
 });
-app.use("/word", (req, res) => {
-  res.send("Hello World 3")
+
+app.delete("/user", (req, res) => {
+  res.send("Delete Succsfully")
 });
+
+
+// app.use("/", (req, res) => {
+//   res.send("Hello World 1 and my name is sumit k")
+// });
 
 app.listen(3000, () => {
   console.log("Server is succesfully listing on 3000...")
